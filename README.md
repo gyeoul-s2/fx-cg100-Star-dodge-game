@@ -1,5 +1,6 @@
 
 # CASIO fx-CG 100 Dodge Game
+[English](#casio-fx-cg-100-dodge-game) | [日本語](#casio-fx-cg-100-避けゲーム)
 
 A lightweight Python arcade game for the **CASIO fx-CG 100** graphing calculator.
 
